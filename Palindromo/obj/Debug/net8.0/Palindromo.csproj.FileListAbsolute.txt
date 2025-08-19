@@ -1,0 +1,14 @@
+C:\C#\Palindromos\Palindromo\Palindromo\bin\Debug\net8.0\Palindromo.exe
+C:\C#\Palindromos\Palindromo\Palindromo\bin\Debug\net8.0\Palindromo.deps.json
+C:\C#\Palindromos\Palindromo\Palindromo\bin\Debug\net8.0\Palindromo.runtimeconfig.json
+C:\C#\Palindromos\Palindromo\Palindromo\bin\Debug\net8.0\Palindromo.dll
+C:\C#\Palindromos\Palindromo\Palindromo\bin\Debug\net8.0\Palindromo.pdb
+C:\C#\Palindromos\Palindromo\Palindromo\obj\Debug\net8.0\Palindromo.GeneratedMSBuildEditorConfig.editorconfig
+C:\C#\Palindromos\Palindromo\Palindromo\obj\Debug\net8.0\Palindromo.AssemblyInfoInputs.cache
+C:\C#\Palindromos\Palindromo\Palindromo\obj\Debug\net8.0\Palindromo.AssemblyInfo.cs
+C:\C#\Palindromos\Palindromo\Palindromo\obj\Debug\net8.0\Palindromo.csproj.CoreCompileInputs.cache
+C:\C#\Palindromos\Palindromo\Palindromo\obj\Debug\net8.0\Palindromo.dll
+C:\C#\Palindromos\Palindromo\Palindromo\obj\Debug\net8.0\refint\Palindromo.dll
+C:\C#\Palindromos\Palindromo\Palindromo\obj\Debug\net8.0\Palindromo.pdb
+C:\C#\Palindromos\Palindromo\Palindromo\obj\Debug\net8.0\Palindromo.genruntimeconfig.cache
+C:\C#\Palindromos\Palindromo\Palindromo\obj\Debug\net8.0\ref\Palindromo.dll
